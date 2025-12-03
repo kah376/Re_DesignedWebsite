@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Activities — Abdellahi Kah</title>
+  <meta name="description" content="Hobbies, side projects and activities">
+  <link rel="icon" href="assets/favicon.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg">
+  <div class="container container-lg">
+    <a class="navbar-brand" href="index.html">Abdellahi Kah</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+        <li class="nav-item"><a class="nav-link active" href="activities.html">Activities</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="section">
+  <div class="container container-lg">
+    <h2 class="section-title">Hobbies & Side Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card-pro fade-up">
+          <h5>Photography</h5>
+          <p class="small-muted">Landscape and street photography that influences my UI compositions and color choices.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card-pro fade-up">
+          <h5>Design Experiments</h5>
+          <p class="small-muted">Wireframing, usability audits and small UI prototypes shared in GitHub repos and slides.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="mt-4">Gallery</h3>
+    <div class="gallery fade-up">
+      <div class="thumb card-pro" data-src="assets/gallery1.jpg"><img src="assets/gallery3.jpg" alt="gallery"></div>
+      <div class="thumb card-pro" data-src="assets/gallery1.jpg"><img src="assets/gallery4.jpg" alt="gallery"></div>
+      <div class="thumb card-pro" data-src="assets/gallery1.jpg"><img src="assets/gallery2.jpg" alt="gallery"></div>
+    </div>
+  </div>
+</main>
+
+<!-- Modal -->
+<div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-body p-0"><img id="modalImage" src="" alt="" style="width:100%; display:block;"></div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container container-lg d-flex justify-content-between">
+    <div>© <strong>Abdellahi Kah</strong></div>
+    <div><a href="contact.html">Contact</a></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
